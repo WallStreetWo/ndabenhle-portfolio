@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ndabenhle Sithole | Software Developer</title>
+  <meta
+    name="description"
+    content="Ndabenhle Sithole is a South Africa-based Software Developer focused on .NET, ASP.NET Core, SQL, JavaScript, Power Platform, testing, automation, and practical business solutions."
+  />
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #f5f8fc;
+      --surface: #ffffff;
+      --surface-2: #eef5ff;
+      --text: #162033;
+      --muted: #5f6f86;
+      --line: #d9e4f2;
+      --primary: #1f7aec;
+      --primary-dark: #135fbd;
+      --accent: #0fb6d8;
+      --success: #198754;
+      --shadow: 0 18px 50px rgba(21, 42, 82, 0.08);
+      --radius: 24px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(15, 182, 216, 0.10), transparent 28%),
+        radial-gradient(circle at top right, rgba(31, 122, 236, 0.10), transparent 24%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .navbar {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.92);
+      border-bottom: 1px solid rgba(217, 228, 242, 0.9);
+      box-shadow: 0 4px 20px rgba(20, 31, 56, 0.04);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      color: var(--text) !important;
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      font-weight: 800;
+      font-size: 1.35rem;
+      box-shadow: 0 12px 24px rgba(31, 122, 236, 0.26);
+    }
+
+    .navbar .nav-link {
+      color: var(--text) !important;
+      font-weight: 600;
+      opacity: 0.88;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
+      color: var(--primary) !important;
+      opacity: 1;
+    }
+
+    .btn-main {
+      background: linear-gradient(135deg, var(--primary), #4da4ff);
+      color: white;
+      border: none;
+      border-radius: 999px;
+      padding: 0.92rem 1.45rem;
+      font-weight: 700;
+      box-shadow: 0 12px 28px rgba(31, 122, 236, 0.24);
+    }
+
+    .btn-main:hover {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: white;
+    }
+
+    .btn-soft {
+      background: white;
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.92rem 1.45rem;
+      font-weight: 700;
+    }
+
+    .btn-soft:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: #f9fcff;
+    }
+
+    .btn-outline-slate {
+      border: 1px solid #b7c9e2;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.92rem 1.45rem;
+      font-weight: 700;
+      background: transparent;
+    }
+
+    .btn-outline-slate:hover {
+      background: #edf5ff;
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .section-pad {
+      padding: 96px 0;
+    }
+
+    .hero {
+      padding-top: 144px;
+      padding-bottom: 72px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.75rem 1rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--text);
+      border: 1px solid rgba(217, 228, 242, 0.92);
+      box-shadow: 0 8px 30px rgba(22, 32, 51, 0.06);
+      font-weight: 600;
+      margin-bottom: 1.35rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.7rem, 5.6vw, 4.9rem);
+      line-height: 1.04;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.1rem;
+      max-width: 820px;
+    }
+
+    .hero-title .gradient-text {
+      background: linear-gradient(135deg, var(--primary-dark), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.14rem;
+      color: var(--muted);
+      max-width: 740px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .skill-pill {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.72rem 1rem;
+      font-weight: 700;
+      box-shadow: 0 8px 18px rgba(18, 30, 54, 0.04);
+    }
+
+    .hero-panel {
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.82), rgba(255,255,255,0.98)),
+        var(--surface);
+      border: 1px solid rgba(217, 228, 242, 0.95);
+      border-radius: 32px;
+      padding: 1.4rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto auto 0;
+      width: 100%;
+      height: 6px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+    }
+
+    .stat-card,
+    .info-card,
+    .feature-card,
+    .download-card,
+    .project-card,
+    .experience-card,
+    .contact-card,
+    .education-card {
+      background: var(--surface);
+      border: 1px solid rgba(217, 228, 242, 0.95);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .stat-card {
+      padding: 1.35rem;
+      height: 100%;
+    }
+
+    .stat-number {
+      font-size: 2.1rem;
+      line-height: 1;
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+    }
+
+    .stat-text {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .panel-block {
+      background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .panel-label {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    .mini-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .mini-tags span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 0.68rem 0.95rem;
+      background: white;
+      border: 1px solid var(--line);
+      font-weight: 700;
+      color: #2b3a54;
+    }
+
+    .mini-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.9rem;
+    }
+
+    .mini-box {
+      border-radius: 22px;
+      background: white;
+      border: 1px solid var(--line);
+      padding: 1rem;
+      min-height: 118px;
+    }
+
+    .mini-box h6 {
+      margin-bottom: 0.5rem;
+      font-weight: 800;
+      color: #344563;
+    }
+
+    .mini-box p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .section-kicker {
+      color: var(--primary);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.82rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+      font-weight: 800;
+      margin-bottom: 0.95rem;
+      letter-spacing: -0.03em;
+    }
+
+    .section-copy {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.06rem;
+      margin-bottom: 0;
+    }
+
+    .info-card,
+    .project-card,
+    .download-card,
+    .experience-card,
+    .contact-card,
+    .education-card,
+    .feature-card {
+      padding: 1.6rem;
+      height: 100%;
+    }
+
+    .icon-wrap {
+      width: 54px;
+      height: 54px;
+      border-radius: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(31, 122, 236, 0.16), rgba(15, 182, 216, 0.18));
+      color: var(--primary-dark);
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .card-title-xl {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 0.8rem;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .experience-card {
+      position: relative;
+      padding-left: 4.2rem;
+    }
+
+    .experience-line {
+      position: absolute;
+      top: 1.7rem;
+      left: 1.65rem;
+      bottom: 1.7rem;
+      width: 2px;
+      background: linear-gradient(180deg, var(--primary), rgba(31,122,236,0.08));
+    }
+
+    .experience-dot {
+      position: absolute;
+      top: 1.7rem;
+      left: 1.15rem;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border: 3px solid white;
+      box-shadow: 0 6px 16px rgba(31, 122, 236, 0.24);
+    }
+
+    .experience-role {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+    }
+
+    .experience-company {
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .experience-date {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .clean-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+
+    .clean-list li {
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      margin-bottom: 0.8rem;
+      color: #304057;
+    }
+
+    .clean-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .clean-list i {
+      color: var(--primary);
+      margin-top: 0.28rem;
+    }
+
+    .badge-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .badge-stack span {
+      border-radius: 999px;
+      background: #edf5ff;
+      border: 1px solid #d1e3ff;
+      color: #164684;
+      font-weight: 700;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .project-card:hover,
+    .download-card:hover,
+    .info-card:hover,
+    .feature-card:hover {
+      transform: translateY(-4px);
+      transition: all 0.28s ease;
+      box-shadow: 0 22px 46px rgba(18, 34, 60, 0.12);
+    }
+
+    .download-card .download-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--primary-dark);
+      font-weight: 800;
+      margin-top: 0.85rem;
+    }
+
+    .download-card .download-link:hover {
+      color: var(--primary);
+    }
+
+    .contact-wrap {
+      background:
+        linear-gradient(135deg, rgba(31,122,236,0.06), rgba(15,182,216,0.08)),
+        #ffffff;
+      border: 1px solid rgba(217, 228, 242, 0.95);
+      border-radius: 32px;
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+    }
+
+    .form-control,
+    .form-select {
+      border-radius: 16px;
+      border: 1px solid #d1dfef;
+      min-height: 54px;
+      padding: 0.9rem 1rem;
+      box-shadow: none !important;
+    }
+
+    textarea.form-control {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: #8cbcff;
+    }
+
+    .footer {
+      padding: 34px 0 48px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-top: 1px solid var(--line);
+      padding-top: 1.6rem;
+    }
+
+    .soft-bg {
+      background: linear-gradient(180deg, rgba(255,255,255,0.32), rgba(255,255,255,0.12));
+    }
+
+    .small-note {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .alert {
+      border-radius: 16px;
+    }
+
+    @media (max-width: 991.98px) {
+      .hero {
+        padding-top: 128px;
+      }
+
+      .hero-title {
+        font-size: 2.8rem;
+      }
+
+      .mini-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .section-pad {
+        padding: 74px 0;
+      }
+
+      .hero-panel {
+        margin-top: 2rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn-main,
+      .btn-soft,
+      .btn-outline-slate {
+        width: 100%;
+        text-align: center;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">
+        <span class="brand-mark">NS</span>
+        <span>Ndabenhle Sithole</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#siteNav"
+        aria-controls="siteNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#downloads">Downloads</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2 mt-3 mt-lg-0">
+            <a class="btn btn-main" href="/documents/Ndabenhle-Sithole-Resume.pdf" download>
+              Download CV
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="hero-badge">
+              <i class="fa-solid fa-briefcase"></i>
+              <span>Software Developer • Automation-Focused • QA Mindset</span>
+            </div>
+
+            <h1 class="hero-title">
+              I build <span class="gradient-text">software that improves processes</span>,
+              saves time, and solves real business problems.
+            </h1>
+
+            <p class="hero-subtitle">
+              I’m Ndabenhle Sithole, a South Africa-based Software Developer focused on
+              building practical digital solutions for real teams. My work combines .NET,
+              ASP.NET Core, SQL, JavaScript, Power Platform, testing, and business systems
+              thinking to deliver software that is useful, reliable, and easy to work with.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-main">
+                <i class="fa-solid fa-paper-plane me-2"></i>Contact Me
+              </a>
+              <a href="#downloads" class="btn btn-soft">
+                <i class="fa-solid fa-folder-open me-2"></i>View Recruiter Pack
+              </a>
+              <a
+                href="https://github.com/WallStreetWo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-slate"
+              >
+                <i class="fa-brands fa-github me-2"></i>GitHub
+              </a>
+            </div>
+
+            <div class="skill-pills">
+              <span class="skill-pill">C#</span>
+              <span class="skill-pill">ASP.NET Core</span>
+              <span class="skill-pill">Entity Framework Core</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">RESTful API</span>
+              <span class="skill-pill">WordPress</span>
+              <span class="skill-pill">Power Automate</span>
+              <span class="skill-pill">Power Apps</span>
+              <span class="skill-pill">Testing & QA</span>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-panel">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="stat-card">
+                    <div class="stat-number">3+</div>
+                    <p class="stat-text">
+                      Years working on software, internal systems, process improvement, and delivery.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <p class="stat-text">
+                      Core portfolio areas highlighted for recruiters and hiring teams.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-block">
+                <div class="panel-label">
+                  <i class="fa-solid fa-bolt"></i>
+                  <span>What I’m strongest at</span>
+                </div>
+
+                <div class="mini-tags">
+                  <span>Internal business apps</span>
+                  <span>Workflow automation</span>
+                  <span>Testing mindset</span>
+                  <span>API & data work</span>
+                  <span>Clean UI improvements</span>
+                  <span>Reporting & process improvement</span>
+                </div>
+              </div>
+
+              <div class="panel-block">
+                <div class="panel-label">
+                  <i class="fa-solid fa-compass"></i>
+                  <span>Open to</span>
+                </div>
+
+                <div class="mini-grid">
+                  <div class="mini-box">
+                    <h6>Best-fit roles</h6>
+                    <p>
+                      Backend / .NET roles, full-stack development, QA-minded software roles,
+                      and business systems engineering.
+                    </p>
+                  </div>
+                  <div class="mini-box">
+                    <h6>Location</h6>
+                    <p>
+                      South Africa-based and open to strong opportunities where impact,
+                      growth, and ownership matter.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="mb-5">
+          <div class="section-kicker">About</div>
+          <h2 class="section-title">A developer who cares about useful outcomes, not just code.</h2>
+          <p class="section-copy">
+            I enjoy turning real operational problems into clear, working software.
+            My experience includes internal applications, workflow automation, business
+            process support, reporting, testing-minded delivery, and production fixes
+            that need both technical skill and practical judgment.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="info-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-gears"></i>
+              </div>
+              <div class="card-title-xl">How I work</div>
+              <p class="muted mb-0">
+                I focus on reliability, usability, maintainability, and delivering software
+                that actually helps teams work better.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="info-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <div class="card-title-xl">What I enjoy solving</div>
+              <p class="muted mb-0">
+                Workflow friction, repetitive manual processes, reporting gaps, business logic
+                issues, and systems that need cleaner structure and better user flow.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="info-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div class="card-title-xl">My mindset</div>
+              <p class="muted mb-0">
+                I bring a QA-aware approach to development, paying attention to edge cases,
+                user impact, testing, and dependable delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-1">
+          <div class="col-lg-6">
+            <div class="education-card">
+              <div class="section-kicker">Education</div>
+              <h3 class="card-title-xl">Formal training that strengthened both theory and execution.</h3>
+
+              <div class="mt-4">
+                <div class="mb-4">
+                  <h5 class="fw-bold mb-1">BSC Honours in Computing</h5>
+                  <div class="muted">University Of South Africa</div>
+                  <div class="small-note">February 2025 – Present</div>
+                </div>
+
+                <div class="mb-4">
+                  <h5 class="fw-bold mb-1">Advanced Diploma in Information Technology</h5>
+                  <div class="muted">Nelson Mandela University</div>
+                  <div class="small-note">Awarded on 26 April 2023</div>
+                </div>
+
+                <div>
+                  <h5 class="fw-bold mb-1">National Diploma in Information Technology</h5>
+                  <div class="muted">Software Development • Nelson Mandela University</div>
+                  <div class="small-note">Awarded on 5 May 2022</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="education-card soft-bg">
+              <div class="section-kicker">Academic strengths</div>
+              <h3 class="card-title-xl">Highlights from my academic record</h3>
+
+              <ul class="clean-list mt-4">
+                <li><i class="fa-solid fa-check"></i><span>Development Software I and II passed with distinction.</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Development Software III: C# passed with distinction.</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Technical Programming I and II passed with distinction.</span></li>
+                <li><i class="fa-solid fa-check"></i><span>IT Project Management passed with distinction.</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Graphical User Interface Design I passed with distinction.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section-pad">
+      <div class="container">
+        <div class="mb-5">
+          <div class="section-kicker">Experience</div>
+          <h2 class="section-title">Practical software delivery across development, automation, and support.</h2>
+          <p class="section-copy">
+            My background includes building, improving, and supporting systems that solve
+            day-to-day business problems — from application development to workflow automation
+            and operational troubleshooting.
+          </p>
+        </div>
+
+        <div class="row g-4">
+  <div class="col-12">
+    <div class="experience-card">
+      <div class="experience-line"></div>
+      <div class="experience-dot"></div>
+      <div class="experience-role">Software Developer</div>
+      <div class="experience-company">Strategic Transfer Solutions</div>
+      <div class="experience-date">November 2025 – Present</div>
+
+      <ul class="clean-list">
+        <li><i class="fa-solid fa-check"></i><span>Maintain and enhance the company website using WordPress, delivering content updates, customisations, new features, and ongoing improvements aligned with business needs.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Develop and improve an internal Leave Management application using .NET, HTML, CSS, and JavaScript, automating leave requests, approvals, notifications, and related workflows.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Introduced automated testing for .NET application features by creating unit and integration tests to validate business rules, calculations, and application behaviour.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Strengthen software quality through a mix of automated testing and manual QA practices, helping identify issues earlier and improving confidence in releases.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Modernised an Excel-based Compliance Calendar by helping implement Microsoft Planner as a structured task management solution for better visibility of responsibilities, due dates, and completion.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Designed and implemented Power Automate workflows for compliance and operational processes, including overdue alerts, recurring reminders, completion notifications, and workflow-driven follow-ups.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Integrated Microsoft Planner and Power Automate to improve task monitoring, accountability, and communication for assigned users and stakeholders.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Maintain and enhance the Briisk Portal through XSLT and C# development, including rating-related and business rule updates.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Support and improve a Clarion-based insurance system through bug fixes, enhancements, and stability-focused development in a business-critical environment.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Provide internal technical support across software, systems, and user issues, helping keep day-to-day operations running with minimal disruption.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="experience-card">
+      <div class="experience-line"></div>
+      <div class="experience-dot"></div>
+      <div class="experience-role">Software Development Engineer</div>
+      <div class="experience-company">CSG International</div>
+      <div class="experience-date">February 2023 – October 2025</div>
+
+      <ul class="clean-list">
+        <li><i class="fa-solid fa-check"></i><span>Researched, designed, and implemented software solutions that met both functional and performance requirements while supporting business goals.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Used Perl scripting to automate processes and improve software efficiency, helping optimise core application functionality.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Tested and evaluated new software features and programs, performing detailed analysis to ensure high quality and a strong user experience.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Identified opportunities to improve existing systems and implemented enhancements that strengthened performance, scalability, and usability.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Wrote clean, efficient, and maintainable code aligned with best practices and development standards.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Created and executed comprehensive test plans and validation procedures to confirm correct software behaviour and release readiness.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Supported system maintenance and upgrades, helping improve stability, security, and performance across existing applications.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Collaborated with developers, UX designers, business analysts, systems analysts, and QA teams to deliver effective, integrated solutions.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="experience-card">
+      <div class="experience-line"></div>
+      <div class="experience-dot"></div>
+      <div class="experience-role">Microsoft 365 Solutions Developer and IT Support Specialist Intern</div>
+      <div class="experience-company">Formex Industries</div>
+      <div class="experience-date">May 2022 – January 2023</div>
+
+      <ul class="clean-list">
+        <li><i class="fa-solid fa-check"></i><span>Designed and developed custom solutions using Microsoft 365 tools, including Power Automate, Power Apps, and SharePoint Online, to streamline internal business processes.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Built Power Apps applications that improved data collection, process flow, and operational efficiency across departments.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Used Power Automate to reduce repetitive manual work and improve turnaround times for internal requests and workflows.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Integrated Excel-based data into Power Platform solutions to support reporting, dashboards, and business decision-making.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Used SQL queries for data extraction and manipulation to support reporting and integration with Microsoft 365 applications.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Provided technical support across hardware, software, systems, and networks, helping minimise downtime for end-users.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Assisted with user account setup, access control, and permissions management to maintain a secure and organised IT environment.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Tested and evaluated new technologies while also helping maintain the company risk register and track IT-related risks.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="experience-card">
+      <div class="experience-line"></div>
+      <div class="experience-dot"></div>
+      <div class="experience-role">Student Assistant</div>
+      <div class="experience-company">Nelson Mandela University</div>
+      <div class="experience-date">February 2021 – December 2021</div>
+
+      <ul class="clean-list">
+        <li><i class="fa-solid fa-check"></i><span>Supported university staff and students with technical and academic-related tasks in a fast-paced learning environment.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Assisted with software installation, configuration, and account setup for academic use.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Provided technical support to help students and lecturers use systems and tools effectively.</span></li>
+        <li><i class="fa-solid fa-check"></i><span>Contributed to a smoother teaching and learning experience by helping resolve practical technology issues quickly.</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+    </section>
+
+    <section id="projects" class="section-pad">
+  <div class="container">
+    <div class="mb-5">
+      <div class="section-kicker">Projects</div>
+      <h2 class="section-title">Projects that show how I build practical, business-focused software.</h2>
+      <p class="section-copy">
+        These projects reflect my approach to development: building useful systems, solving real workflow problems,
+        and combining backend logic, clean UI, automation, and reliable business rules.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="project-card h-100">
+          <div class="icon-wrap">
+            <i class="fa-solid fa-calendar-check"></i>
+          </div>
+          <h3 class="card-title-xl">Leave System – Full-Stack Internal Leave Web App</h3>
+          <p class="muted mb-1"><strong>Strategic Transfer Solutions</strong></p>
+          <p class="muted mb-3">Dec 2025 – Present</p>
+
+          <p class="muted">
+            Designed and developed an internal Leave Management web application to replace manual and paper-based
+            leave processes, delivering an end-to-end digital solution that improved efficiency, visibility,
+            control, and day-to-day workflow management across the business.
+          </p>
+
+          <p class="muted">
+            Built secure role-based access for Employees, Managers, and Admin users, implemented leave workflows,
+            approvals, notifications, validations, working day calculations, balance calculations, cycle handling,
+            cancellation rules, and administrative oversight features.
+          </p>
+
+          <p class="muted">
+            Introduced automated testing for critical leave-related functionality, helping reduce regression risk
+            and improve reliability as the application grew.
+          </p>
+
+          <div class="badge-stack">
+            <span>C#</span>
+            <span>ASP.NET Core</span>
+            <span>Entity Framework Core</span>
+            <span>SQL Server</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>Testing</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="project-card h-100">
+          <div class="icon-wrap">
+            <i class="fa-solid fa-burger"></i>
+          </div>
+          <h3 class="card-title-xl">Snack Dash – Full-Stack Food Delivery Web App</h3>
+          <p class="muted mb-1"><strong>Personal Project</strong></p>
+          <p class="muted mb-3">May 2025 – Present</p>
+
+          <p class="muted">
+            Designed and developed a complete food delivery web application inspired by modern platforms like Uber Eats,
+            showcasing full-stack development from database design and secure authentication to dynamic user experience
+            and administrative tooling.
+          </p>
+
+          <p class="muted">
+            Built secure registration and login with ASP.NET Core Identity, role-based access control, and Google OAuth 2.0.
+            Developed dynamic restaurant and menu pages, search and filtering, session-based cart functionality,
+            admin management tools, and a more interactive ordering experience backed by RESTful APIs.
+          </p>
+
+          <div class="badge-stack">
+            <span>C#</span>
+            <span>ASP.NET Core</span>
+            <span>Entity Framework Core</span>
+            <span>REST API</span>
+            <span>SQL Server</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>ASP.NET Identity</span>
+            <span>Google OAuth</span>
+          </div>
+
+          <div class="d-flex gap-2 flex-wrap mt-3">
+            <a href="#" class="btn btn-sm btn-outline-light">View Live Demo</a>
+            <a href="#" class="btn btn-sm btn-outline-light">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="project-card h-100">
+          <div class="icon-wrap">
+            <i class="fa-solid fa-prescription-bottle-medical"></i>
+          </div>
+          <h3 class="card-title-xl">e-Prescribing Software</h3>
+          <p class="muted mb-1"><strong>Nelson Mandela University</strong></p>
+          <p class="muted mb-3">February 2023 – December 2023</p>
+
+          <p class="muted">
+            Designed and developed a web-based e-Prescribing system focused on improving prescription management,
+            patient safety, and access to centralised medical information.
+          </p>
+
+          <p class="muted">
+            The system supported prescription handling, medical history tracking, and real-time checks for medication
+            interactions and contraindications, helping demonstrate how software can improve clinical workflows and
+            reduce risk in sensitive environments.
+          </p>
+
+          <div class="badge-stack">
+            <span>C#</span>
+            <span>ASP.NET Core</span>
+            <span>Entity Framework Core</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>jQuery</span>
+            <span>SQL Server</span>
+            <span>VS Code</span>
+          </div>
+
+          <div class="d-flex gap-2 flex-wrap mt-3">
+            <a href="#" class="btn btn-sm btn-outline-light">View Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="project-card h-100">
+          <div class="icon-wrap">
+            <i class="fa-solid fa-key"></i>
+          </div>
+          <h3 class="card-title-xl">Random Password Generator</h3>
+          <p class="muted mb-1"><strong>Personal Project</strong></p>
+          <p class="muted mb-3">February 2025</p>
+
+          <p class="muted">
+            Built a web-based password generator designed to create secure, randomised passwords based on user preferences,
+            including password length, uppercase and lowercase letters, numbers, and special characters.
+          </p>
+
+          <p class="muted">
+            The application focused on practical security and clean usability, using JavaScript for real-time password
+            generation and C# for backend processing, with a responsive interface styled using CSS.
+          </p>
+
+          <div class="badge-stack">
+            <span>C#</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Security</span>
+            <span>Responsive UI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="downloads" class="section-pad">
+      <div class="container">
+        <div class="mb-5">
+          <div class="section-kicker">Downloads</div>
+          <h2 class="section-title">A recruiter-friendly pack, ready to access in one place.</h2>
+          <p class="section-copy">
+            I’ve structured my key professional documents so recruiters and hiring teams can
+            quickly review my profile, qualifications, and supporting records.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="download-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-file-lines"></i>
+              </div>
+              <h3 class="card-title-xl">CV / Resume</h3>
+              <p class="muted">
+                My professional resume with experience, projects, technical skills, and role fit.
+              </p>
+              <a class="download-link" href="/documents/Ndabenhle-Sithole-Resume.pdf" download>
+                <i class="fa-solid fa-download"></i>Download CV
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="download-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3 class="card-title-xl">Academic Record</h3>
+              <p class="muted">
+                Full academic transcript and qualification record from Nelson Mandela University.
+              </p>
+              <a class="download-link" href="/documents/Ndabenhle-Sithole-Academic-Record.pdf" download>
+                <i class="fa-solid fa-download"></i>Download Academic Record
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="download-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-certificate"></i>
+              </div>
+              <h3 class="card-title-xl">National Diploma Certificate</h3>
+              <p class="muted">
+                National Diploma in Information Technology (Software Development).
+              </p>
+              <a class="download-link" href="/documents/national-diploma-certificate.pdf" download>
+                <i class="fa-solid fa-download"></i>Download Certificate
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="download-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <h3 class="card-title-xl">Advanced Diploma Certificate</h3>
+              <p class="muted">
+                Advanced Diploma in Information Technology qualification certificate.
+              </p>
+              <a class="download-link" href="/documents/advanced-diploma-certificate.pdf" download>
+                <i class="fa-solid fa-download"></i>Download Certificate
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="download-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-folder-tree"></i>
+              </div>
+              <h3 class="card-title-xl">Recruiter Pack</h3>
+              <p class="muted">
+                A combined pack with CV, academic documents, certificates, and supporting profile files.
+              </p>
+              <a class="download-link" href="/documents/ndabenhle-sithole-recruiter-pack.zip" download>
+                <i class="fa-solid fa-download"></i>Download Recruiter Pack
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="download-card">
+              <div class="icon-wrap">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <h3 class="card-title-xl">Certificates</h3>
+              <p class="muted">
+                Technical and professional certificates relevant to my development and QA journey.
+              </p>
+              <a class="download-link" href="/documents/certificates.zip" download>
+                <i class="fa-solid fa-download"></i>Download Certificates
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-pad">
+      <div class="container">
+        <div class="contact-wrap">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-5">
+              <div class="section-kicker">Contact</div>
+              <h2 class="section-title">Let’s talk about opportunities where I can add real value.</h2>
+              <p class="section-copy">
+                I’m open to conversations around software development, backend work, internal systems,
+                workflow automation, QA-aware development, and practical problem solving.
+              </p>
+
+              <div class="row g-3 mt-2">
+                <div class="col-sm-6">
+                  <div class="contact-card">
+                    <div class="icon-wrap">
+                      <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="card-title-xl mb-2">Email</div>
+                    <p class="muted mb-0">Use the form and I’ll get back to you as soon as I can.</p>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="contact-card">
+                    <div class="icon-wrap">
+                      <i class="fa-brands fa-github"></i>
+                    </div>
+                    <div class="card-title-xl mb-2">GitHub</div>
+                    <p class="muted mb-0">
+                      <a
+                        href="https://github.com/WallStreetWo"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >github.com/WallStreetWo</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <form id="contactForm">
+                <input
+                  type="text"
+                  name="company"
+                  id="company"
+                  autocomplete="off"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  style="position:absolute;left:-9999px"
+                />
+
+                <div id="formAlert" class="alert d-none" role="alert" aria-live="polite"></div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label fw-semibold" for="name">Your Name</label>
+                    <input id="name" class="form-control" placeholder="Enter your name" required />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label fw-semibold" for="email">Your Email</label>
+                    <input
+                      id="email"
+                      type="email"
+                      class="form-control"
+                      placeholder="Enter your email"
+                      required
+                    />
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label fw-semibold" for="message">Message</label>
+                    <textarea
+                      id="message"
+                      class="form-control"
+                      rows="6"
+                      placeholder="Tell me about the role, project, or opportunity."
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button id="sendBtn" class="btn btn-main w-100" type="submit">
+                      <span
+                        class="spinner-border spinner-border-sm me-2 d-none"
+                        id="btnSpinner"
+                        role="status"
+                        aria-hidden="true"
+                      ></span>
+                      Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <div class="small-note mt-3">
+                Good fit for backend roles, internal business systems, workflow automation,
+                QA-minded product delivery, and practical software development.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="fw-bold">Ndabenhle Sithole</div>
+          <div class="small-note">
+            Software Developer focused on practical solutions, clean execution, and business impact.
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#downloads">Downloads</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/WallStreetWo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const alertEl = document.getElementById('formAlert');
+    const btn = document.getElementById('sendBtn');
+    const spinner = document.getElementById('btnSpinner');
+
+    function showAlert(kind, text) {
+      alertEl.className = `alert alert-${kind}`;
+      alertEl.textContent = text;
+      alertEl.classList.remove('d-none');
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      if (document.getElementById('company').value.trim() !== '') {
+        return;
+      }
+
+      const payload = {
+        name: document.getElementById('name').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        message: document.getElementById('message').value.trim()
+      };
+
+      if (!payload.name || !payload.email || !payload.message) {
+        showAlert('warning', 'Please complete all fields.');
+        return;
+      }
+
+      try {
+        btn.disabled = true;
+        spinner.classList.remove('d-none');
+
+        const res = await fetch('/send-email', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json().catch(() => ({}));
+
+        if (res.ok) {
+          showAlert('success', 'Message sent successfully. I’ll get back to you soon.');
+          form.reset();
+          setTimeout(() => {
+            alertEl.classList.add('d-none');
+          }, 5000);
+        } else {
+          showAlert('danger', data.error || 'Failed to send message.');
+        }
+      } catch (err) {
+        showAlert('danger', 'Network error — please try again.');
+      } finally {
+        btn.disabled = false;
+        spinner.classList.add('d-none');
+      }
+    });
+  </script>
+</body>
+</html>
